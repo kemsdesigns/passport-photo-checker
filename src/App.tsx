@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { analyzeImageMock, type AnalysisResult } from './mockAi';
 import { Upload } from './components/Upload';
 import { Results } from './components/Results';
@@ -28,6 +29,7 @@ function App() {
 
   return (
     <div className="app-container">
+      <Analytics />
       <div className="card-panel">
         
         {/* Header */}
